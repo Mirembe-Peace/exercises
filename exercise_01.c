@@ -13,10 +13,7 @@ int main(){
     int arr[n];
 
     printf("Ehter the values to be inserted into the array \n PS: remember the size of the array:\n");
-    for(int i = 0; i < n; i++){
         scanf("%d", &arr[i]);
-
-        }
 
     printf("%d is the largest value in your array\n", max_value(arr, n));
 
